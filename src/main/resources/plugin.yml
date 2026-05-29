@@ -1,0 +1,9 @@
+name: Lilis-AzureNBT-Lite
+version: '${project.version}'
+main: org.lilis.lilis_af_nbt.Main
+api-version: '1.20'
+depend: [ ]
+authors: [ LozinLilis ]
+commands:
+  lilis_af_nbt:
+    aliases: [ lan ]

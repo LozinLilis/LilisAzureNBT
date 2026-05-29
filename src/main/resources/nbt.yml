@@ -1,0 +1,4 @@
+# the key_name under AzureFlow.data you want to transfer to be exposed: (String) transferred key_name
+# for example ( icon: "icon" ) and the key-value "AzureFlow.data.icon: xxx" will be exposed as "icon: xxx"
+icon: "icon"
+model: "model"
